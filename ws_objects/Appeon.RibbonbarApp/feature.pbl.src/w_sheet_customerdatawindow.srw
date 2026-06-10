@@ -303,7 +303,7 @@ end event
 type cb_save from commandbutton within w_sheet_customerdatawindow
 integer x = 923
 integer y = 40
-integer width = 357
+integer width = 759
 integer height = 120
 integer taborder = 20
 boolean bringtotop = true
